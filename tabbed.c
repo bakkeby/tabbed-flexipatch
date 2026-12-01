@@ -55,7 +55,7 @@ enum {
 	WMDelete,
 	WMName,
 	WMState,
-	WMPID,
+	WMPid,
 	WMFullscreen,
 	XEmbed,
 	WMSelectTab,
